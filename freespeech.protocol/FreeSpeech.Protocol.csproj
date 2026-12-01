@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- The wire format shared by the clients and the servers: frames, envelope and the texts that are signed on one side and
+       verified on the other. No dependency. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>FreeSpeech.Protocol</RootNamespace>
+  </PropertyGroup>
+
+</Project>

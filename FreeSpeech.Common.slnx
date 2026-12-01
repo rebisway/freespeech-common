@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/freespeech.protocol/">
+    <Project Path="freespeech.protocol/FreeSpeech.Protocol.csproj" />
+  </Folder>
+</Solution>

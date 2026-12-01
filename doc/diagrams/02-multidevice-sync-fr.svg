@@ -1,0 +1,35 @@
+<svg viewBox="0 0 860 260" xmlns="http://www.w3.org/2000/svg" font-family="'IBM Plex Mono',ui-monospace,Consolas,monospace" role="img" aria-label="B envoie un message à A ; le serveur le remet à toutes les connexions actives de A ; un appareil hors ligne ne le reçoit pas et se rattrape par le miroir d’un autre appareil">
+  <rect x="0" y="0" width="860" height="260" fill="#ffffff"/>
+  <style>
+    .lbl{font-size:11px;fill:#6b665d;font-family:'IBM Plex Mono',monospace}
+    .actor{font-size:12.5px;fill:#1c1a17;font-weight:600;font-family:'IBM Plex Mono',monospace}
+  </style>
+  <text x="40" y="30" class="actor">B</text>
+  <text x="420" y="30" class="actor" text-anchor="middle">Serveur (registre did_A → [conn1, conn2])</text>
+  <text x="760" y="30" class="actor" text-anchor="end">A · Device 1</text>
+  <text x="760" y="60" class="actor" text-anchor="end">A · Device 2 (hors ligne)</text>
+
+  <line x1="40" y1="45" x2="40" y2="230" stroke="#1c1a17" opacity="0.25"/>
+  <line x1="420" y1="45" x2="420" y2="230" stroke="#1c1a17" opacity="0.25"/>
+  <line x1="760" y1="75" x2="760" y2="230" stroke="#1c1a17" opacity="0.25"/>
+
+  <path d="M40 90 L414 90" fill="none" stroke="#2f6f6e" stroke-width="1.6" marker-end="url(#arrowAcc)"/>
+  <text x="230" y="82" class="lbl" text-anchor="middle">message(uid, text) chiffré pour A</text>
+
+  <path d="M426 90 L754 90" fill="none" stroke="#2f6f6e" stroke-width="1.6" marker-end="url(#arrowAcc)"/>
+  <text x="590" y="82" class="lbl" text-anchor="middle">relayé (conn1 active)</text>
+
+  <rect x="700" y="100" width="60" height="24" rx="4" fill="#dff0ef"/>
+  <text x="730" y="116" class="lbl" text-anchor="middle">reçu ✓</text>
+
+  <rect x="426" y="140" width="334" height="1" fill="none"/>
+  <text x="590" y="150" class="lbl" text-anchor="middle">Device 2 hors ligne : le relais ne stocke rien, il ne reçoit pas ce message</text>
+  <text x="590" y="172" class="lbl" text-anchor="middle">rattrapage à la demande : miroir d’un autre appareil (§1)</text>
+
+  <defs>
+    <marker id="arrowAcc" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><polygon points="0,0 7,3 0,6" fill="#2f6f6e"/></marker>
+    <marker id="arrowWarn" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><polygon points="0,0 7,3 0,6" fill="#a8501f"/></marker>
+    <marker id="arrowDevice" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><polygon points="0,0 7,3 0,6" fill="#4a5a8a"/></marker>
+  </defs>
+  <text x="20" y="252" font-family="'IBM Plex Sans',sans-serif" font-size="12" fill="#6b665d">Chaque appareil connecté reçoit l’enveloppe. Un message envoyé par un appareil est copié sur les autres (self-sync, §5).</text>
+</svg>
